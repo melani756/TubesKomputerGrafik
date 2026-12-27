@@ -49,3 +49,6 @@ input[type=range] { accent-color: #9bcf7a; }
 
 h3 { color: #9bcf7a; border-bottom: 1px solid #3a3844; padding-bottom: 4px; }
 
+@media (max-width: 600px) {
+  #panel { width: 180px; font-size: 12px; }
+}
