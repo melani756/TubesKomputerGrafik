@@ -44,3 +44,6 @@ button { transition: background .2s; }
 button:hover { background: #b6e29a; }
 
 #panel { border-radius: 0 0 10px 0; border: 1px solid #3a3844; }
+
+input[type=range] { accent-color: #9bcf7a; }
+
