@@ -40,3 +40,5 @@ button:focus-visible, select:focus-visible, input:focus-visible {
 }
 
 canvas { display: block; }
+button { transition: background .2s; }
+button:hover { background: #b6e29a; }
