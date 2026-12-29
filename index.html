@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebun Teh 3D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="panel">
+  <h3>Sudut pandang</h3>
+  <button id="btnFront">Tampak depan</button><button id="btnTop">Tampak atas</button>
+
+  <h3>Transformasi benda</h3>
+  <select id="pilih"></select>
+  <label>Posisi X <input type="range" id="posX" min="-7" max="7" step="0.1"></label>
+  <label>Posisi Z <input type="range" id="posZ" min="-5" max="5" step="0.1"></label>
+  <label>Rotasi Y <input type="range" id="rotY" min="0" max="6.28" step="0.05"></label>
+  <label>Skala <input type="range" id="skala" min="0.5" max="2" step="0.05"></label>
+
+  <h3>Pencahayaan</h3>
+  <label>Intensitas <input type="range" id="intensitas" min="0" max="3" step="0.05" value="1.2"></label>
+  <label>Warna cahaya <input type="color" id="warna" value="#ffffff"></label>
+  <button id="btnMode">Mode malam</button>
+</div>
+
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module" src="script.js"></script>
+</body>
+</html>
